@@ -1,0 +1,8 @@
+{
+    "parent": "minecraft:block/cube_bottom_top",
+    "textures": {
+    "top": "minecraft:block/yellow_poplar_leaves/yellow_poplar_leaves1",
+    "bottom": "minecraft:block/yellow_poplar_leaves/yellow_poplar_leaves1",
+    "side": "minecraft:block/yellow_poplar_leaves/yellow_poplar_leaves2"
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "variants": {
+        "": [ 
+				{ "model": "block/yellow_poplar_leaves/yellow_poplar_leaves1", "weight": 10 }, 		
+				{ "model": "block/yellow_poplar_leaves/yellow_poplar_leaves2", "weight": 5 },
+				{ "model": "block/yellow_poplar_leaves/yellow_poplar_leaves3", "weight": 10 },
+				{ "model": "block/yellow_poplar_leaves/yellow_poplar_leaves4", "weight": 1 }
+
+			]
+    }
+}
