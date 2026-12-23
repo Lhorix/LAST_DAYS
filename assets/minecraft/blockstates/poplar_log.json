@@ -1,0 +1,55 @@
+{
+    "variants": {
+        "axis=y": [
+            {
+                "model": "block/poplar_log/poplar_log1",
+                "weight": 10
+            },
+            {
+                "model": "block/poplar_log/poplar_log2",
+                "weight": 2
+            },
+            {
+                "model": "block/poplar_log/poplar_log3",
+                "weight": 2
+            }
+        ],
+        "axis=z": [
+            {
+                "model": "block/poplar_log/poplar_log1",
+                "x": 90,
+                "weight": 10
+            },
+            {
+                "model": "block/poplar_log/poplar_log2",
+                "x": 90,
+                "weight": 2
+            },
+            {
+                "model": "block/poplar_log/poplar_log3",
+                "x": 90,
+                "weight": 2
+            }
+        ],
+        "axis=x": [
+            {
+                "model": "block/poplar_log/poplar_log1",
+                "x": 90,
+                "y": 90,
+                "weight": 10
+            },
+            {
+                "model": "block/poplar_log/poplar_log2",
+                "x": 90,
+                "y": 90,
+                "weight": 2
+            },
+            {
+                "model": "block/poplar_log/poplar_log3",
+                "x": 90,
+                "y": 90,
+                "weight": 2
+            }
+        ]
+    }
+}
