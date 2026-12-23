@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:block/cube_all",
+    "textures": {
+        "all": "block/red_poplar_leaves/red_poplar_leaves4"
+    }
+}
